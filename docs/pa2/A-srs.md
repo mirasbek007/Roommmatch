@@ -12,7 +12,7 @@ It contains 20 functional and 10 nonfunctional requirements. Priorities: Must, S
 |---|---|---|---|---|---|
 | FR-01 | Functional | **Registration.** The system shall let a student register with an email and a password. | Must | A valid email and a password of at least 8 characters return 201 and create one account; a second request with the same email returns 409 and creates none. | FT-01, FT-02 |
 | FR-02 | Functional | **Sign-in and sign-out.** The system shall let a registered student sign in and sign out. | Must | Correct credentials return 200 and a session token; wrong credentials return 401; after sign-out the same token returns 401. | FT-03, FT-04, FT-20 |
-| FR-03 | Functional | **Student profile.** The system shall let a student create, view and edit their own profile. | Must | Values saved with PUT are returned unchanged by GET; an edit of another student's profile returns 403. | FT-05 |
+| FR-03 | Functional | **Student profile.** The system shall let a student create, view and edit their own profile. | Must | Values saved with PUT are returned unchanged by GET; no endpoint accepts the id of another student, so an edit always changes the student's own profile. | FT-05 |
 | FR-04 | Functional | **Lifestyle questionnaire.** The system shall let a student complete the lifestyle questionnaire. | Must | A full set of valid answers is saved; a missing or out-of-range answer returns 400, names the field and saves nothing. | FT-06, FT-07 |
 | FR-05 | Functional | **Preferences and mandatory constraints.** The system shall let a student set budget, city and smoking preferences and mark each as mandatory or optional. | Must | Saved values and mandatory marks are returned unchanged; a minimum budget above the maximum returns 400. | FT-08 |
 | FR-06 | Functional | **Candidate discovery.** The system shall exclude from the results the student and every candidate who breaks a mandatory constraint of either side. | Must | On a test set of 20 students the returned set equals the expected set; with no eligible candidates the response is 200 with an empty list and the app shows a message. | FT-09, FT-19 |
@@ -45,6 +45,18 @@ It contains 20 functional and 10 nonfunctional requirements. Priorities: Must, S
 | NFR-08 | Nonfunctional | **Data integrity.** The database shall reject inconsistent records. | Must | Inserting an answer for a missing user, or a second answer set for the same user, fails with a database constraint error. | DI-01 |
 | NFR-09 | Nonfunctional | **ML quality.** The trained model shall predict mutual acceptance better than both baselines. | Must | On at least 100 labeled pairs of real students, with no student in both training and test data, the mean F1 of the model exceeds the F1 of the rules and of the majority class by more than 0.05. | ML-02 to ML-06 |
 | NFR-10 | Nonfunctional | **Honest presentation of scores.** The app shall tell the student how a score was produced. | Must | Every screen with a score states that it is automated, names the method (model or rules) and contains no words that promise success. | XP-01, ML-01 |
+
+## Business rules
+
+| ID | Rule | Requirements |
+|---|---|---|
+| BR-01 | A constraint removes a candidate only if at least one of the two students marked it as mandatory. It is checked for both sides. | FR-05, FR-06 |
+| BR-02 | Budgets fit if the two ranges share at least one value. | FR-06 |
+| BR-03 | A student is a candidate only with a complete profile, questionnaire and preferences, while the profile is visible and the account is not blocked. | FR-06, FR-19, FR-20 |
+| BR-04 | A model may rank students only if it was trained on real pairs and passed the evaluation gate. Otherwise the rules rank. | FR-07, FR-08, NFR-09 |
+| BR-05 | A missing score is never replaced by a guess or an old value. | FR-14 |
+| BR-06 | Nothing about a student is saved before consent to the current text version. | FR-13, NFR-03 |
+| BR-07 | The ML Service receives answers with random references and no name, email or account id. | NFR-02, NFR-03 |
 
 ## Coverage of the user goals (Sketch 1)
 
@@ -80,6 +92,7 @@ It contains 20 functional and 10 nonfunctional requirements. Priorities: Must, S
 
 | ID | Priority before | Priority now | Change |
 |---|---|---|---|
+| FR-03 | Must | Must | Criterion changed after the first version: every address is `/me/...`, so the case "403 for another student" cannot occur |
 | FR-06 | Must | Must | Constraints are now checked for both sides |
 | FR-07 | Must | Must | Approved model only, see ADR-2 |
 | FR-08 | Must | Must | The method (model or rules) is always stated, see ADR-2 |
@@ -101,4 +114,4 @@ The priority changes follow from the effort estimate in `G-sprint-plan.md`: the 
 
 ## Test identifiers
 
-FT, SEC and UX tests continue the numbering of `docs/testing/verification-evaluation-plan.md`. New: FT-21 to FT-27, PERF-01 (load), PRV-01 (field list and server location), REL-01 (repeated requests), DI-01 (database constraints), MNT-01 (timed setup), CMP-01 (Android versions), XP-01 (screen wording), ML-01 to ML-06. ML-06 is the evaluation gate on real pairs. Tests FT-10, FT-11, FT-12, FT-18 and ML-01 to ML-05 already run for the ML Service (`ml-service/tests`).
+The scenario, input and expected result of each test are in [J-acceptance-tests.md](J-acceptance-tests.md). FT, SEC and UX tests continue the numbering of `docs/testing/verification-evaluation-plan.md`.

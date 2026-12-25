@@ -7,7 +7,7 @@ import assert from 'node:assert/strict';
 import { createServer, type RequestListener } from 'node:http';
 import type { AddressInfo } from 'node:net';
 import { after, before, beforeEach, test } from 'node:test';
-import { type Api, startApi } from './api.js';
+import { ANSWERS, type Api, startApi } from './api.js';
 
 let api: Api;
 let realMl: string;
@@ -67,6 +67,17 @@ test('FT-13: explanations equal the stored answers', async () => {
     { topic: 'Noise tolerance', you: '2 of 5', candidate: '3 of 5' },
     { topic: 'Guests', you: '2 of 5', candidate: '2 of 5' },
   ]);
+});
+
+test('FT-16: a changed answer is used by the next request', async () => {
+  const me = await api.student('me');
+  await api.student('early', { bedtime: 22 });
+  await api.student('late', { bedtime: 27 });
+  const names = async () => (await api.call('GET', '/recommendations', { token: me.token }))
+    .body.candidates.map((c: any) => c.displayName);
+  assert.deepEqual(await names(), ['early', 'late']);
+  await api.call('PUT', '/me/answers', { token: me.token, body: { ...ANSWERS, bedtime: 27 } });
+  assert.deepEqual(await names(), ['late', 'early']);
 });
 
 test('FT-09: of 20 students exactly the eligible ones are returned', async () => {

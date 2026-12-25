@@ -4,7 +4,7 @@ Status: proposed, for the design review. Author: Ayan Matayev.
 
 ## Context
 
-FR-07 and the supervisor's feedback FB-01 require machine learning. NFR-09 requires that the model beats the rules. Today there are no labeled pairs of real students, so no model can be shown to work. FR-08 needs a ranking in Sprint 2, and NFR-10 forbids presenting a score as more than it is.
+FR-07 and the supervisor's feedback FB-01 require machine learning. NFR-09 requires that the model beats the rules. Today there are no labeled pairs of real students, so no model can be shown to work. FR-08 needs a ranking in Week 5 for the Midterm, and NFR-10 forbids presenting a score as more than it is.
 
 ## Options
 

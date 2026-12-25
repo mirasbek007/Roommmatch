@@ -35,7 +35,7 @@ export DATABASE_URL=postgresql://roommate:roommate@localhost:5432/roommatematch_
 npm run build && npm run db:deploy && npm test
 ```
 
-In Windows PowerShell, write `$env:DATABASE_URL="..."` instead of `export`, and run the three npm commands one by one. Expected: `pass 19`, in about 40 seconds. The slowest part is bcrypt, which is slow on purpose.
+In Windows PowerShell, write `$env:DATABASE_URL="..."` instead of `export`, and run the three npm commands one by one. Expected: `pass 21`, in about 40 seconds. The slowest part is bcrypt, which is slow on purpose.
 
 ## Endpoints
 

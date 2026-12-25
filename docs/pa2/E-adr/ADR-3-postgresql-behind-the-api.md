@@ -10,7 +10,7 @@ The Mobile App needs profiles, answers and preferences (FR-03, FR-04, FR-05). FR
 
 | Option | For | Against |
 |---|---|---|
-| 1. PostgreSQL, reached only through the Backend API | Foreign keys and unique constraints (NFR-08); FR-06 is one SQL query; can run on any server in Kazakhstan (NFR-03) | The API, migrations and backups must be written and maintained |
+| 1. PostgreSQL, reached only through the Backend API | Foreign keys and unique constraints (NFR-08); FR-06 is one database query; can run on any server in Kazakhstan (NFR-03) | The API, migrations and backups must be written and maintained |
 | 2. Cloud Firestore, used directly from the Mobile App | Less backend code, offline cache, live updates | No Firestore location in Kazakhstan (NFR-03); no foreign keys (NFR-08); FR-06 would need the data of other students on the phone or extra server code |
 | 3. MongoDB behind the Backend API | Flexible documents, can also run in Kazakhstan | Links between users are not enforced by the database (NFR-08) |
 

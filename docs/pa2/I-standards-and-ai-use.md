@@ -48,17 +48,21 @@ Laws: https://adilet.zan.kz/rus/docs/Z1300000094 (No. 94-V) and https://adilet.z
 
 | Field | Entry |
 |---|---|
-| Date of the discussion | TO FILL IN |
+| Date of the discussion | PENDING, not discussed yet as far as this repository shows |
 | Supervisor | Tomiris Zhaksylyk |
-| Result (accepted, or changes requested) | TO FILL IN |
-| Answer to the open question | TO FILL IN |
+| Result (accepted, or changes requested) | PENDING, not discussed yet as far as this repository shows |
+| Answer to the open question | PENDING, not discussed yet as far as this repository shows |
 
 ## 4. AI Use Statement
 
 | Tool | Used for |
 |---|---|
-| Claude (Anthropic) | Drafting of components A to I, the report and the slides; diagrams; code and tests of the proof of concept; search for public sources |
+| Claude (Anthropic) | Drafting of documents A to M, the report and the slides; diagrams; code and tests of the proof of concept (`ml-service/`); code and tests of the first version of the workflow (`backend/`, `mobile/`); the test workflow on GitHub; search for public sources and prices |
+
+Affected parts: almost all text and code of Assignment 2 was drafted with the tool. The key prompts are in [prompts/key-prompts.md](prompts/key-prompts.md).
+
+**How it was checked.** The tests were run, and the workflow was completed in a browser. PENDING: which files, estimates and claims I read, checked or changed myself.
 
 **My own input.** The work is based on the Project Sketch, which I wrote with Mirasbek Idiatulla without this tool: the goals, the rough requirements, the main risks, the design of the experiment and the available hours. For PA2 I decided the form of the submission (individual, with the partner's part shown separately), gave the course dates for the plan, and chose the content and number of the slides.
 
-**Data.** No real student data were given to the tool. All numbers in `F-proof-of-concept.md` come from running the code in the repository.
+**Data.** No real student data were given to the tool. All numbers in `F-proof-of-concept.md` come from running the code in the repository. The students in the demonstration database are invented.

@@ -19,6 +19,8 @@ The proof of concept covers the riskiest part of the whole project (Sketch 4). T
 
 Q3 is about the experiment, not about students. Its data are synthetic: the answers are random and the "true" taste of the students is set by me.
 
+The tests of Q2 were repeated on 25 December 2026 with Python 3.13: 14 of 14 passed.
+
 ## 2. What was built
 
 `PairFeatureBuilder` turns the answers of two students into ten similarities (features F01 to F10 of `docs/ml-research/ml-model-design.md`). `EvaluationGate` runs the protocol of Sketch 4: train on all groups but one, test on the remaining one, compare with both baselines. All decision thresholds are chosen on training pairs only. `PredictionApi` returns scores and names the method.
@@ -54,9 +56,9 @@ In the first situation the model cannot be truly better, yet the rule "higher F1
 | Form without names, with consent text and 12 questions; 3 groups of 10 students | 4 to 6 January 2027 |
 | Students answer, then say yes or no to 9 anonymized profiles of their group | 7 to 17 January |
 | Check on 10 January: at least 50 labeled pairs, otherwise risk plan R-01 starts | 10 January |
-| Run the gate on the real files (partner), report the result whatever it is | 1 to 14 February |
+| Run the gate on the real files (partner), report the result whatever it is | 18 to 31 January |
 
-If the gate fails, risk plan R-03 applies.
+If the gate fails, risk plan R-03 applies. If there are not enough pairs, the contingency plan of R-01 applies. The rules of the experiment are fixed in [L-evaluation-protocol.md](L-evaluation-protocol.md).
 
 ## 6. How to repeat
 

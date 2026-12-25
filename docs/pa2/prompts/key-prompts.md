@@ -1,0 +1,22 @@
+# Key AI prompts
+
+The assignment asks to keep the key prompts in the repository. Tool: Claude (Anthropic), Claude Code.
+
+## 25 December 2026: completion of Assignment 2
+
+Files given to the tool: the assignment, the PA1 report, the Pre-Defense 1 report, the YouTrack evidence, and this repository.
+
+Prompt, as written:
+
+> can u do this assignment using all this documents ,all nessary links and other information in the documents first of tell me is enough information or u need more
+
+The repository was then added to the project. The tool compared the draft in `docs/pa2` with the assignment and produced:
+
+- the first version of `backend/` and `mobile/`, their tests, and `.github/workflows/tests.yml`;
+- documents J, K, L, the draft of M, and this file;
+- the new order of the work in G, the scales and the contingency plan in C, the business rules in A, the interfaces and deployment decisions in D;
+- the new version of the report and the slides.
+
+## Earlier on 25 December 2026: draft of documents A to I and the proof of concept
+
+PENDING: these prompts are in an earlier conversation. Copy the most important ones here before the submission.

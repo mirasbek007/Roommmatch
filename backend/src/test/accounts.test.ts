@@ -36,20 +36,20 @@ test('FT-03, FT-04, FT-20: sign-in, wrong credentials, sign-out', async () => {
   assert.equal((await api.call('GET', '/me/profile', { token })).status, 401);
 });
 
-test('FT-04: an expired session is refused', async () => {
+test('SEC-07: an expired session is refused', async () => {
   const { id, token } = await api.account('expired@example.test');
   await api.prisma.session.updateMany({ where: { userId: id }, data: { expiresAt: new Date(0) } });
   assert.equal((await api.call('GET', '/me/profile', { token })).status, 401);
 });
 
-test('SEC-01: only hashes of passwords and tokens are stored', async () => {
+test('SEC-04: only hashes of passwords and tokens are stored', async () => {
   const { id, token } = await api.account('hash@example.test');
   const user = await api.prisma.user.findUniqueOrThrow({ where: { id }, include: { sessions: true } });
   assert.match(user.passwordHash, /^\$2[ab]\$12\$/);
   assert.ok(!JSON.stringify(user).includes(token));
 });
 
-test('SEC-04: every other endpoint returns 401 without a token', async () => {
+test('SEC-01: every other endpoint returns 401 without a token', async () => {
   for (const [method, path] of [
     ['POST', '/auth/logout'], ['POST', '/me/consent'], ['GET', '/me/profile'], ['PUT', '/me/profile'],
     ['GET', '/me/answers'], ['PUT', '/me/answers'], ['GET', '/me/preferences'], ['PUT', '/me/preferences'],
@@ -67,6 +67,17 @@ test('FT-17: nothing is saved without consent', async () => {
     where: { id }, include: { answers: true, preference: true, profile: true },
   });
   assert.deepEqual([user.answers, user.preference, user.profile], [null, null, null]);
+});
+
+test('FT-05: a profile is returned unchanged and belongs to the signed-in student', async () => {
+  const [me, other] = [await api.student('profile-me'), await api.student('profile-other')];
+  const body = { displayName: 'Aruzhan', university: 'Test University' };
+  assert.equal((await api.call('PUT', '/me/profile', { token: me.token, body })).status, 200);
+  assert.deepEqual((await api.call('GET', '/me/profile', { token: me.token })).body, body);
+  const withId = { ...body, userId: other.id };
+  assert.equal((await api.call('PUT', '/me/profile', { token: me.token, body: withId })).status, 400);
+  const unchanged = await api.call('GET', '/me/profile', { token: other.token });
+  assert.equal(unchanged.body.displayName, 'profile-other');
 });
 
 test('FT-06, REL-01: answers are returned unchanged, ten equal requests leave one row', async () => {

@@ -38,21 +38,44 @@ A link with multiplicity 2 joins two different users: for example, a `Compatibil
 - `Recommendation` is merged into `CompatibilityPrediction`, which stores the score, method and model version.
 - `Session`, `Report` and `SavedCandidate` are added for FR-02, FR-17 and FR-18.
 
+`Report` and `SavedCandidate` are designed but not created yet, because FR-17 and FR-18 are Could items. The ranges of answers, budgets and scores are also CHECK constraints in the database.
+
+## 6. Interfaces
+
+| Interface | Provided by | Contract |
+|---|---|---|
+| Account, consent, profile, answers, preferences, recommendations | Backend API | JSON over HTTP with a session token; endpoints in `backend/README.md`. HTTPS is added with the first server |
+| `POST /predict-compatibility` | ML Service | Answers and random references in; method, model version and ranked scores out. `/docs` of the running service shows the schema |
+| Database | PostgreSQL | `backend/prisma/schema.prisma` and the migration |
+
+The Backend API does not trust the answer of the ML Service: a missing, repeated or unknown reference, or a score outside 0 to 1, becomes error 503 (BR-05).
+
+## 7. Deployment and security decisions
+
+| Decision | Reason |
+|---|---|
+| For the demonstration all server parts run on one server in Almaty. Only the Backend API has a public port | NFR-03, SEC-09 |
+| Passwords are stored as bcrypt hashes (cost 12), session tokens as SHA-256 hashes | NFR-02: a stolen copy of the database contains no usable password or token |
+| Every endpoint needs a token unless it is marked as public in the code | NFR-02: a forgotten check fails safely |
+| Requests with unknown fields are refused by both services | NFR-03: only documented data enter the system |
+
+**Not solved yet:** limits on the number of sign-in attempts, HTTPS, and secure storage of the token on the phone. They are planned with PB-05 and PB-03.
+
 ## Names in the diagrams and in the code
 
-Names are identical everywhere. "Planned" parts do not exist yet and must use these names.
+Names are identical everywhere. "First version" is the thin version of 25 December 2026, see [K-implementation-status.md](K-implementation-status.md). "Planned" parts do not exist yet and must use these names.
 
 | Name | Level | Source code |
 |---|---|---|
-| Mobile App | Container | planned: `mobile/` |
-| Backend API | Container | planned: `backend/` |
+| Mobile App | Container | **first version:** `mobile/` |
+| Backend API | Container | **first version:** `backend/` |
 | ML Service | Container | **runs:** `ml-service/` |
-| PostgreSQL Database | Container | planned: `backend/prisma/schema.prisma` |
-| AuthModule | Component of Backend API | planned: class `AuthModule` |
-| ProfileModule | Component of Backend API | planned: class `ProfileModule` |
-| QuestionnaireModule | Component of Backend API | planned: class `QuestionnaireModule` |
-| RecommendationModule | Component of Backend API | planned: class `RecommendationModule` |
-| PrivacyModule | Component of Backend API | planned: class `PrivacyModule` |
+| PostgreSQL Database | Container | **first version:** `backend/prisma/schema.prisma` |
+| AuthModule | Component of Backend API | **first version:** class `AuthModule` in `backend/src/auth/` |
+| ProfileModule | Component of Backend API | **first version:** class `ProfileModule` in `backend/src/profile/` |
+| QuestionnaireModule | Component of Backend API | **first version:** class `QuestionnaireModule` in `backend/src/questionnaire/` |
+| RecommendationModule | Component of Backend API | **first version:** class `RecommendationModule` in `backend/src/recommendation/` |
+| PrivacyModule | Component of Backend API | **consent only:** class `PrivacyModule` in `backend/src/privacy/` |
 | ModerationModule | Component of Backend API | planned: class `ModerationModule` |
 | PredictionApi | Component of ML Service | **runs:** `app/prediction_api.py` |
 | PairFeatureBuilder | Component of ML Service | **runs:** class `PairFeatureBuilder` in `app/pair_feature_builder.py` |

@@ -23,5 +23,5 @@ The proof of concept supports the choice for NFR-01: 100 candidates were scored 
 ## Consequences
 
 - Cost: two services to start and host, and an extra contract test. This is risk R-08.
-- The Backend API needs a 3-second timeout and must turn every error into a message without a score (FR-14).
+- The Backend API stops waiting after 3 seconds and turns every error into a message without a score (FR-14). The first version does this, and test FT-18 checks a stopped, failing, silent and wrong service.
 - Limitation: every request sends the answers of all eligible candidates, at most 500 per request.

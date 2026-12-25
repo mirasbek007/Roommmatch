@@ -40,7 +40,7 @@ Tomiris Zhaksylyk
 The core application will include student accounts, profiles, lifestyle questionnaires, ML-based roommate recommendations, and compatibility results. Messaging and push notifications are potential future features.
 
 ## Current Status
-Design phase, Practical Assignment 2 (December 2026). The proof of concept of the ML Service runs (`ml-service/`). The mobile app and the backend are not implemented yet, and no model has been trained on real students.
+Design phase, Practical Assignment 2 (December 2026). The first thin version of the core workflow runs: a student registers, answers the questionnaire and sees ranked candidates ([status](docs/pa2/K-implementation-status.md)). Candidates are ranked by rules, because no model has been trained on real students yet.
 
 ## Project Management
 YouTrack: https://ayanshayan.youtrack.cloud/projects/RMM
@@ -49,4 +49,8 @@ YouTrack: https://ayanshayan.youtrack.cloud/projects/RMM
 The current requirements, plan and architecture are in [docs/pa2](docs/pa2/README.md). Documents of Pre-Defense 1 are in the other folders of `docs/`.
 
 ## Installation and Testing
-See [ml-service/README.md](ml-service/README.md). Setup of the mobile app and the backend will be added with their first runnable version.
+Start the parts in this order. Each README has the commands for start and tests.
+
+1. [ml-service](ml-service/README.md): Python, compatibility scores
+2. [backend](backend/README.md): NestJS and PostgreSQL
+3. [mobile](mobile/README.md): Expo app
