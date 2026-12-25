@@ -2,7 +2,7 @@
 
 Author: Ayan Matayev (SE-2402). Supervisor: Tomiris Zhaksylyk. Graduation project partner: Mirasbek Idiatulla (SE-2422), who submits his own work.
 
-This version replaces version 1.0 (`docs/requirements/software-requirements-specification.md`). The identifiers FR-01 to FR-18 and NFR-01 to NFR-10 keep their meaning. FR-19 and FR-20 are new.
+This version replaces version 1.0 ([SRS 1.0](https://github.com/AyanShayan/roommate-matching-app/blob/main/docs/requirements/software-requirements-specification.md)). The identifiers FR-01 to FR-18 and NFR-01 to NFR-10 keep their meaning. FR-19 and FR-20 are new.
 
 It contains 20 functional and 10 nonfunctional requirements. Priorities: Must, Should, Could, Won't (not in this course).
 
@@ -114,4 +114,4 @@ The priority changes follow from the effort estimate in `G-sprint-plan.md`: the 
 
 ## Test identifiers
 
-The scenario, input and expected result of each test are in [J-acceptance-tests.md](J-acceptance-tests.md). FT, SEC and UX tests continue the numbering of `docs/testing/verification-evaluation-plan.md`.
+The scenario, input and expected result of each test are in [J-acceptance-tests.md](J-acceptance-tests.md). FT, SEC and UX tests continue the numbering of [verification plan of Pre-Defense 1](https://github.com/AyanShayan/roommate-matching-app/blob/main/docs/testing/verification-evaluation-plan.md).

@@ -4,7 +4,7 @@
 
 ## Recorded work before this assignment
 
-Source: YouTrack evidence of 23 October 2026 and the pull requests of the repository. This is background and not part of the work for Assignment 2.
+Source: YouTrack evidence of 23 October 2026 and the pull requests of the [diploma project repository](https://github.com/AyanShayan/roommate-matching-app). This is background and not part of the work for Assignment 2.
 
 | Student | Tasks |
 |---|---|

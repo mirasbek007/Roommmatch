@@ -23,7 +23,7 @@ The tests of Q2 were repeated on 25 December 2026 with Python 3.13: 14 of 14 pas
 
 ## 2. What was built
 
-`PairFeatureBuilder` turns the answers of two students into ten similarities (features F01 to F10 of `docs/ml-research/ml-model-design.md`). `EvaluationGate` runs the protocol of Sketch 4: train on all groups but one, test on the remaining one, compare with both baselines. All decision thresholds are chosen on training pairs only. `PredictionApi` returns scores and names the method.
+`PairFeatureBuilder` turns the answers of two students into ten similarities (features F01 to F10 of [ML model design](https://github.com/AyanShayan/roommate-matching-app/blob/main/docs/ml-research/ml-model-design.md)). `EvaluationGate` runs the protocol of Sketch 4: train on all groups but one, test on the remaining one, compare with both baselines. All decision thresholds are chosen on training pairs only. `PredictionApi` returns scores and names the method.
 
 ## 3. Result of Q3
 

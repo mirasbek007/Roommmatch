@@ -1,56 +1,27 @@
-# Roommate Matching Application
+# RoommateMatch: Assignment 2
 
-## Project Overview
-Development of a Compatibility-Based Roommate Matching Application for University Students.
+Project plan, requirements and design of RoommateMatch, a mobile application that helps university students compare habits before they choose a roommate.
 
-This project aims to develop a mobile application that uses Machine Learning to recommend compatible roommates based on students' lifestyle habits, preferences, and living requirements.
+- **Report:** [RoommateMatch_PA2_Report.pdf](docs/pa2/report/RoommateMatch_PA2_Report.pdf)
+- **All documents:** [docs/pa2](docs/pa2/README.md)
+- **State of the code:** [implementation status](docs/pa2/K-implementation-status.md)
+- **Task board:** https://ayanshayan.youtrack.cloud/projects/RMM
+- **Diploma project:** https://github.com/AyanShayan/roommate-matching-app
 
-## Problem Statement
-University students may experience difficulties finding suitable roommates due to differences in sleep schedules, cleanliness, noise tolerance, and personal habits. The application aims to support more informed roommate selection.
+This repository contains only the work for Assignment 2. The history before 25 December 2026, the interviews, the literature review and the Pre-Defense 1 documents stay in the diploma project repository.
 
-## Target Users
-University students who are looking for compatible roommates for shared accommodation.
+## What runs
 
-## Project Objectives
-- Develop a mobile application for Android and iOS.
-- Implement student registration and profile management.
-- Design a lifestyle compatibility questionnaire.
-- Develop an ML-based roommate matching algorithm.
-- Provide personalized roommate recommendations.
-- Evaluate ML performance against a rule-based baseline.
+The first thin version of the core workflow: a student registers, answers the questionnaire and sees ranked candidates. Candidates are ranked by rules, because no model has been trained on real students yet.
 
-## Project Team
-- Ayan Matayev — Mobile Frontend Development & UI/UX Design
-- Mirasbek Idiatulla — Backend Development & Machine Learning
-
-## Supervisor
-Tomiris Zhaksylyk
-
-## Technology Stack
-- Mobile: React Native, Expo, TypeScript
-- Backend: NestJS, Node.js
-- Database: PostgreSQL, Prisma ORM
-- Machine Learning: Python, scikit-learn
-- ML Service: FastAPI
-- UI/UX: Figma
-- Version Control: GitHub
-- Project Management: YouTrack
-
-## Project Scope
-The core application will include student accounts, profiles, lifestyle questionnaires, ML-based roommate recommendations, and compatibility results. Messaging and push notifications are potential future features.
-
-## Current Status
-Design phase, Practical Assignment 2 (December 2026). The first thin version of the core workflow runs: a student registers, answers the questionnaire and sees ranked candidates ([status](docs/pa2/K-implementation-status.md)). Candidates are ranked by rules, because no model has been trained on real students yet.
-
-## Project Management
-YouTrack: https://ayanshayan.youtrack.cloud/projects/RMM
-
-## Documentation
-The current requirements, plan and architecture are in [docs/pa2](docs/pa2/README.md). Documents of Pre-Defense 1 are in the other folders of `docs/`.
-
-## Installation and Testing
 Start the parts in this order. Each README has the commands for start and tests.
 
 1. [ml-service](ml-service/README.md): Python, compatibility scores
 2. [backend](backend/README.md): NestJS and PostgreSQL
 3. [mobile](mobile/README.md): Expo app
+
+## Project
+
+Ayan Matayev (SE-2402): mobile app and design. Mirasbek Idiatulla (SE-2422): backend and machine learning. Supervisor: Tomiris Zhaksylyk, Astana IT University.
+
+Almost all text and code of this assignment was drafted with Claude. See the [AI Use Statement](docs/pa2/I-standards-and-ai-use.md) and the [key prompts](docs/pa2/prompts/key-prompts.md).
