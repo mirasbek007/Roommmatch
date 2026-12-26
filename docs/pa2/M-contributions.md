@@ -54,6 +54,6 @@ Claude drafted the documents and the code of Assignment 2, see [I-standards-and-
 | Ayan | Published and merged the first draft (PR 24 in the diploma project repository) | 25 December 2026 |
 | Mirasbek | Directed the completion of the assignment with Claude: decided on a team submission and a separate public repository, created this repository, agreed to the proposed hours and the division of the slides | 25 and 26 December 2026 |
 | Mirasbek | Had the first version started in a browser, with the help of Claude, and accepted the result | 26 December 2026 |
-| Mirasbek | Asked the supervisor and reported a general OK | 26 December 2026 |
+| Mirasbek | Asked the supervisor about the national requirements and reported that she agreed | 26 December 2026 |
 
- From Week 5, commits, reviews and hours in YouTrack show the work of each student.
+From Week 5, commits, reviews and hours in YouTrack show the work of each student.

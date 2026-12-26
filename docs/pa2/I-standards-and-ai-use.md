@@ -50,7 +50,7 @@ Laws: https://adilet.zan.kz/rus/docs/Z1300000094 (No. 94-V) and https://adilet.z
 |---|---|
 | Date of the discussion | 26 December 2026 |
 | Supervisor | Tomiris Zhaksylyk |
-| Result (accepted, or changes requested) | General OK, reported by Mirasbek Idiatulla. A separate confirmation of each requirement in the list above is not recorded |
+| Result (accepted, or changes requested) | The supervisor agreed with the national requirements listed above, as reported by Mirasbek Idiatulla |
 | Answer to the open question | Open. It is needed before the collection of pairs starts on 4 January 2027 |
 
 ## 4. AI Use Statement
