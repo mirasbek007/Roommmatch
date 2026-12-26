@@ -74,6 +74,10 @@ Prompts of Mirasbek, as written and in order. Short messages that did not change
 
    > so u covered al lthings that asked in this assignment ?
 
+9. Table of contents. The tool added the contents and page numbers to the report.
+
+   > can u add table of contents
+
 ## Earlier on 25 December 2026: draft of documents A to I and the proof of concept
 
 The prompts of this first draft were not kept in the repository, so they are not listed here. The results are in the first two commits of this repository.
