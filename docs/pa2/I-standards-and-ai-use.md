@@ -40,7 +40,7 @@ Prepared on 25 December 2026 from public sources. We are not lawyers.
 
 Laws: https://adilet.zan.kz/rus/docs/Z1300000094 (No. 94-V) and https://adilet.zan.kz/eng/docs/Z2500000230 (No. 230-VIII). Article 21 was read at https://zan.adilet.kz/ru/ob-iskusstvennom-intellekte-17-11-2025-no-230-viii/st-21/.
 
-**Not checked against the law itself:** the rows on Articles 8 and 12 and on the 15 working days come from a commentary, https://metrium.kz/blog/personalnye-dannye-kazakhstan-2026-sait-politika. We must compare them with the text of the law before the discussion with the supervisor.
+**Not checked against the law itself:** the rows on Articles 8 and 12 and on the 15 working days come from a commentary, https://metrium.kz/blog/personalnye-dannye-kazakhstan-2026-sait-politika. We still have to compare them with the text of the law.
 
 **Open question for the supervisor:** does the collection of labeled pairs from 30 students need an approval of the university?
 
