@@ -1,8 +1,12 @@
 # Mobile App
 
-The Expo application of RoommateMatch. It has the four screens of the core workflow: sign-in, "About you" (consent, profile, questionnaire, preferences), matches, and the comparison with one candidate.
+The Expo application of RoommateMatch. The screens follow the Figma prototype of RMM-9 (Pre-Defense 1 report, section 9) and are in Russian like the prototype: welcome, registration, sign-in, four setup steps, matches, candidate, compatibility, filters and "my profile".
+
+The prototype shows some data that the Backend API does not store or send yet, so the app leaves it out instead of inventing it: age and year of study, "about me", photo, district, type of housing, move-in date, number of roommates, the budget of a candidate, and hiding the profile. The questionnaire keeps the full scales of the API instead of the two answers per question of the prototype. "Filters" edits the mandatory conditions, which the server applies.
 
 Needs Node.js 22.13 or newer and the running [Backend API](../backend/README.md).
+
+![The twelve screens with invented data](screens.png)
 
 ## Start
 
