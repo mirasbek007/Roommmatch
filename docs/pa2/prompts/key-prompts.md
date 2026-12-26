@@ -78,6 +78,12 @@ Prompts of Mirasbek, as written and in order. Short messages that did not change
 
    > can u add table of contents
 
+10. Slides. The tool rebuilt the slides with key points and the design of the app, and moved the details to the speaker notes.
+
+    > now give me presentation that will consider key points because it will be good rather explainig whole report to teacger
+
+    > to simple design can use colours taht put app use
+
 ## Earlier on 25 December 2026: draft of documents A to I and the proof of concept
 
 The prompts of this first draft were not kept in the repository, so they are not listed here. The results are in the first two commits of this repository.
