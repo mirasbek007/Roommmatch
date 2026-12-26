@@ -19,7 +19,7 @@ The students in the pictures are invented (`npm run seed`). The scores come from
 
 The first two rows, the type check and the bundle also run on every pull request (`.github/workflows/tests.yml`).
 
-On 26 December 2026 the first version was also started on a computer of the team, in a browser and with the help of Claude.
+On 26 December 2026 Mirasbek also had the first version started in a browser, with the help of Claude.
 
 ## State by requirement
 
