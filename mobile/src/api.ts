@@ -56,7 +56,23 @@ export class ApiError extends Error {
 }
 
 export const messageOf = (error: unknown) =>
-  error instanceof ApiError ? error.message : 'Something went wrong. Try again.';
+  error instanceof ApiError ? error.message : 'Что-то пошло не так. Попробуй ещё раз.';
+
+/** The server answers in English. Messages that a student can meet are shown in Russian. */
+const SERVER_MESSAGES: Record<string, string> = {
+  'An account with this email already exists': 'Аккаунт с этой почтой уже есть. Войди в него.',
+  'Wrong email or password': 'Неверная почта или пароль.',
+  'email must be an email': 'Проверь адрес почты.',
+  'Compatibility scores are unavailable. Try again later.': 'Оценки сейчас недоступны. Попробуй позже.',
+};
+
+function russian(status: number, message: unknown): string {
+  const known = [message].flat().map((line) => SERVER_MESSAGES[String(line)]).find(Boolean);
+  if (known) return known;
+  if (status === 401) return 'Сессия закончилась. Выйди и войди снова.';
+  if (status === 400) return 'Сервер не принял данные. Проверь поля.';
+  return 'Сервер не смог выполнить запрос. Попробуй позже.';
+}
 
 async function call<T>(method: string, path: string, token?: string, body?: unknown): Promise<T> {
   const controller = new AbortController();
@@ -73,11 +89,11 @@ async function call<T>(method: string, path: string, token?: string, body?: unkn
     });
     const text = await response.text();
     const data = text ? JSON.parse(text) : undefined;
-    if (!response.ok) throw new ApiError(response.status, [data?.message ?? 'Request failed'].flat().join('\n'));
+    if (!response.ok) throw new ApiError(response.status, russian(response.status, data?.message));
     return data;
   } catch (error) {
     if (error instanceof ApiError) throw error;
-    throw new ApiError(0, 'The server cannot be reached. Check the connection and try again.');
+    throw new ApiError(0, 'Нет связи с сервером. Проверь интернет и попробуй ещё раз.');
   } finally {
     clearTimeout(timer);
   }
@@ -114,12 +130,16 @@ export type Setup = Awaited<ReturnType<typeof readSetup>>;
 
 export const isComplete = (setup: Setup) => Boolean(setup.profile && setup.answers && setup.preferences);
 
-/** The consent goes first: the server refuses everything else without it (FR-13). */
-export async function saveSetup(token: string, profile: Profile, answers: Answers, preferences: Preferences) {
-  await call('POST', '/me/consent', token, { textVersion: 'draft-1' });
-  await call('PUT', '/me/profile', token, profile);
-  await call('PUT', '/me/answers', token, answers);
-  await call('PUT', '/me/preferences', token, preferences);
-}
+/** The server refuses to save anything about a student before this (FR-13). */
+export const giveConsent = (token: string) => call('POST', '/me/consent', token, { textVersion: 'draft-1' });
+
+export const saveProfile = (token: string, profile: Profile) =>
+  call<Profile>('PUT', '/me/profile', token, profile);
+
+export const saveAnswers = (token: string, answers: Answers) =>
+  call<Answers>('PUT', '/me/answers', token, answers);
+
+export const savePreferences = (token: string, preferences: Preferences) =>
+  call<Preferences>('PUT', '/me/preferences', token, preferences);
 
 export const readMatches = (token: string) => call<Matches>('GET', '/recommendations', token);
