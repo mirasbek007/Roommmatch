@@ -20,8 +20,17 @@ Start the parts in this order. Each README has the commands for start and tests.
 2. [backend](backend/README.md): NestJS and PostgreSQL
 3. [mobile](mobile/README.md): Expo app
 
+## Contributors
+
+| Student | GitHub | Responsible for |
+|---|---|---|
+| Ayan Matayev (SE-2402) | [AyanShayan](https://github.com/AyanShayan) | Requirements, backlog and traceability, risk register, project plan, mobile app |
+| Mirasbek Idiatulla (SE-2422) | [mirasbek007](https://github.com/mirasbek007) | Architecture and design decisions, acceptance tests, evaluation protocol, proof of concept (ML Service), backend and database |
+
+The table shows who answers for a part, not who wrote it. The full division is in [Individual contributions](docs/pa2/M-contributions.md).
+
 ## Project
 
-Ayan Matayev (SE-2402): mobile app and design. Mirasbek Idiatulla (SE-2422): backend and machine learning. Supervisor: Tomiris Zhaksylyk, Astana IT University.
+Supervisor: Tomiris Zhaksylyk, Astana IT University.
 
 Almost all text and code of this assignment was drafted with Claude. See the [AI Use Statement](docs/pa2/I-standards-and-ai-use.md) and the [key prompts](docs/pa2/prompts/key-prompts.md).
