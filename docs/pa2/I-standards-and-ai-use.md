@@ -48,10 +48,10 @@ Laws: https://adilet.zan.kz/rus/docs/Z1300000094 (No. 94-V) and https://adilet.z
 
 | Field | Entry |
 |---|---|
-| Date of the discussion | PENDING, not discussed yet as far as this repository shows |
+| Date of the discussion | Not confirmed yet |
 | Supervisor | Tomiris Zhaksylyk |
-| Result (accepted, or changes requested) | PENDING, not discussed yet as far as this repository shows |
-| Answer to the open question | PENDING, not discussed yet as far as this repository shows |
+| Result (accepted, or changes requested) | Not confirmed yet. Until then, the list above is our own reading of the sources |
+| Answer to the open question | Open. It is needed before the collection of pairs starts on 4 January 2027 |
 
 ## 4. AI Use Statement
 
@@ -61,7 +61,7 @@ Laws: https://adilet.zan.kz/rus/docs/Z1300000094 (No. 94-V) and https://adilet.z
 
 Affected parts: almost all text and code of Assignment 2 was drafted with the tool. The key prompts are in [prompts/key-prompts.md](prompts/key-prompts.md).
 
-**How it was checked.** The tests were run, and the workflow was completed in a browser. PENDING: which files, estimates and claims each of us read, checked or changed.
+**How it was checked.** The tests were run, and the workflow was completed in a browser. These checks were also made with the tool. The review of the code by the responsible student is planned for Week 5 (tasks T2 to T6 in `G-sprint-plan.md`), and the estimates are judgements that the first weekly check will test.
 
 **Our own input.** The work is based on the Project Sketch, which we wrote without this tool: the goals, the rough requirements, the main risks, the design of the experiment and the available hours. For PA2 Ayan gave the course dates for the plan and chose the content and number of the slides.
 

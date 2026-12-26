@@ -1,21 +1,34 @@
 # M. Individual contributions
 
-**DRAFT. The rows marked PENDING must be written by the students before the submission.** They cannot be taken from the repository.
+Team: Ayan Matayev (SE-2402, GitHub AyanShayan) and Mirasbek Idiatulla (SE-2422, GitHub mirasbek007).
 
-## Recorded work before this assignment
+## Earlier work that Assignment 2 builds on
 
-Source: YouTrack evidence of 23 October 2026 and the pull requests of the [diploma project repository](https://github.com/AyanShayan/roommate-matching-app). This is background and not part of the work for Assignment 2.
+This work was done from 15 to 23 October 2026 for the first pre-defense. It is not claimed as new work for Assignment 2. The pull requests are in the [diploma project repository](https://github.com/AyanShayan/roommate-matching-app).
 
-| Student | Tasks |
-|---|---|
-| Ayan Matayev (GitHub AyanShayan) | RMM-1 proposal, RMM-2 interviews, RMM-4 comparison of systems, RMM-7 requirements, RMM-9 prototype, RMM-11 management plan, RMM-12 supervisor feedback |
-| Mirasbek Idiatulla (GitHub mirasbek007) | RMM-3 literature review, RMM-5 technology comparison, RMM-6 ML design, RMM-8 architecture, RMM-10 evaluation plan |
+| Student | Earlier work | Evidence | Used in Assignment 2 for |
+|---|---|---|---|
+| Ayan | Proposal (RMM-1) | PR 1, PR 2 | Scope and objectives |
+| Ayan | Findings of five student interviews (RMM-2); the interviews were conducted by both | PR 4 | Questionnaire and weights of the rules |
+| Ayan | Requirements, version 1.0 (RMM-7) | PR 11 | A. Requirements, version 2.0 |
+| Ayan | Mobile prototype in Figma (RMM-9) | PR 20 | Screens of the Mobile App |
+| Ayan | Management plan and risk register (RMM-11) | PR 22 | C. Risk register, G. Sprint plan |
+| Mirasbek | Interview guide (RMM-2) | PR 3 | Questionnaire |
+| Mirasbek | Technology comparison (RMM-5) | PR 9 | ADR-1 and ADR-3 |
+| Mirasbek | Design of the machine learning part (RMM-6) | PR 10 | ML Service, F. Proof of concept |
+| Mirasbek | Architecture (RMM-8) | PR 14 to 19 | D. Architecture |
+| Mirasbek | Verification and evaluation plan (RMM-10) | PR 21 | J. Acceptance tests, L. Evaluation protocol |
 
-## Assignment 2
+## Responsibilities in Assignment 2
 
-| Student | Own contribution | Evidence |
-|---|---|---|
-| Ayan Matayev | PENDING: what Ayan decided, wrote, checked and changed | PENDING: commits, notes, YouTrack tasks |
-| Mirasbek Idiatulla | PENDING: what Mirasbek decided, wrote, checked and changed | PENDING: commits, notes, YouTrack tasks |
+Each of us answers for these parts at the design review and develops them further from Week 5.
 
-The draft documents and the first version of the code were produced with Claude, see [I-standards-and-ai-use.md](I-standards-and-ai-use.md). They are not listed as the work of a student. From Week 5, the responsible developer of each item is named in [B-product-backlog.md](B-product-backlog.md).
+| Student | Documents | Code | Planned hours, Weeks 5 to 10 |
+|---|---|---|---|
+| Ayan | A. Requirements, B. Backlog, C. Risks, G. Sprint plan, H. Traceability | `mobile/` | 31 |
+| Mirasbek | D. Architecture, E. Decision records, F. Proof of concept, J. Acceptance tests, L. Evaluation protocol | `backend/`, `ml-service/` | 32 |
+| Both | I. Standards and AI use, K. Implementation status, the report and the slides | `.github/workflows/` | |
+
+## How the work of Assignment 2 was made
+
+Claude drafted the documents and the code of Assignment 2, see [I-standards-and-ai-use.md](I-standards-and-ai-use.md). The table above therefore shows who is responsible for a part, and not who wrote it. Ayan published and merged the first draft on 25 December 2026 (PR 24 in the diploma project repository). From Week 5, commits, reviews and hours in YouTrack show the work of each student.

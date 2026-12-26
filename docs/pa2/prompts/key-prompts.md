@@ -25,4 +25,4 @@ The tool moved the documents, the code and their history to this repository.
 
 ## Earlier on 25 December 2026: draft of documents A to I and the proof of concept
 
-PENDING: these prompts are in an earlier conversation. Copy the most important ones here before the submission.
+The prompts of this first draft were not kept in the repository, so they are not listed here. The results are in the first two commits of this repository.

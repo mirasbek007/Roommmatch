@@ -10,7 +10,7 @@ Version 2, 25 December 2026. Version 1 planned the ranked list for 31 January. T
 | Mirasbek Idiatulla | Backend API, database, ML Service | 6 | 36 |
 | Total |  | 12 | 72 |
 
-RoommateMatch is a graduation project of two students. This package is our team submission. The hours per week are from the Project Sketch. The estimates of each item must be confirmed by the developer who does the work; for the items of Mirasbek this is still PENDING.
+RoommateMatch is a graduation project of two students. This package is our team submission. The hours per week are from the Project Sketch. The team has agreed to the planned hours: 31 h for Ayan and 32 h for Mirasbek.
 
 **Remaining course workload.** Week 4 (6 h) goes to this package and the design review, Weeks 5 to 10 (36 h) to the backlog, and Week 11 (6 h) to the final report, the slides and the demonstration. That is 48 h for each of us.
 
