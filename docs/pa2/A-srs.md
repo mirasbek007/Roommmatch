@@ -1,6 +1,6 @@
 # A. Software Requirements Specification, version 2.0
 
-Author: Ayan Matayev (SE-2402). Supervisor: Tomiris Zhaksylyk. Graduation project partner: Mirasbek Idiatulla (SE-2422), who submits his own work.
+Team: Ayan Matayev (SE-2402) and Mirasbek Idiatulla (SE-2422). Supervisor: Tomiris Zhaksylyk.
 
 This version replaces version 1.0 ([SRS 1.0](https://github.com/AyanShayan/roommate-matching-app/blob/main/docs/requirements/software-requirements-specification.md)). The identifiers FR-01 to FR-18 and NFR-01 to NFR-10 keep their meaning. FR-19 and FR-20 are new.
 

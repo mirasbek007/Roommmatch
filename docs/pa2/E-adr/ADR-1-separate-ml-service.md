@@ -1,6 +1,6 @@
 # ADR-1. Run the model in a separate ML Service
 
-Status: proposed, for the design review. Author: Ayan Matayev.
+Status: proposed, for the design review. Authors: Ayan Matayev, Mirasbek Idiatulla.
 
 ## Context
 

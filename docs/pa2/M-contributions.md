@@ -1,6 +1,6 @@
 # M. Individual contributions
 
-**DRAFT. The rows marked PENDING must be written by the student before the submission.** They cannot be taken from the repository.
+**DRAFT. The rows marked PENDING must be written by the students before the submission.** They cannot be taken from the repository.
 
 ## Recorded work before this assignment
 
@@ -15,7 +15,7 @@ Source: YouTrack evidence of 23 October 2026 and the pull requests of the [diplo
 
 | Student | Own contribution | Evidence |
 |---|---|---|
-| Ayan Matayev | PENDING: what I decided, wrote, checked and changed myself | PENDING: commits, notes, YouTrack tasks |
-| Mirasbek Idiatulla | PENDING: only if he contributed to this package | PENDING |
+| Ayan Matayev | PENDING: what Ayan decided, wrote, checked and changed | PENDING: commits, notes, YouTrack tasks |
+| Mirasbek Idiatulla | PENDING: what Mirasbek decided, wrote, checked and changed | PENDING: commits, notes, YouTrack tasks |
 
 The draft documents and the first version of the code were produced with Claude, see [I-standards-and-ai-use.md](I-standards-and-ai-use.md). They are not listed as the work of a student. From Week 5, the responsible developer of each item is named in [B-product-backlog.md](B-product-backlog.md).

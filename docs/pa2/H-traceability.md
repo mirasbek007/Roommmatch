@@ -37,7 +37,7 @@ The scenario of each test is in [J-acceptance-tests.md](J-acceptance-tests.md).
 
 (1) FR-15 is a Won't item, so no component is designed for it in this course.
 
-"Passes" means that the automated test runs in `ml-service/tests` or `backend/src/test` today. "For the Backend API" means that the server is tested and the screen is not tested automatically. A passing test does not close the backlog item: the author still has to review the code and try it on a phone. "Planned" tests do not exist yet.
+"Passes" means that the automated test runs in `ml-service/tests` or `backend/src/test` today. "For the Backend API" means that the server is tested and the screen is not tested automatically. A passing test does not close the backlog item: the responsible developer still has to review the code and try it on a phone. "Planned" tests do not exist yet.
 
 ## Every component serves a requirement
 

@@ -1,6 +1,6 @@
 # ADR-3. Keep all data in PostgreSQL behind the Backend API
 
-Status: proposed, for the design review. Author: Ayan Matayev.
+Status: proposed, for the design review. Authors: Ayan Matayev, Mirasbek Idiatulla.
 
 ## Context
 

@@ -1,12 +1,12 @@
 # B. Product backlog
 
-The list is ordered: the top item is done first. The Must items are the MVP. Estimates are in hours and were made bottom-up, separately for each developer. "Mine" is the work of Ayan Matayev, "Partner" is the work of Mirasbek Idiatulla.
+The list is ordered: the top item is done first. The Must items are the MVP. Estimates are in hours and were made bottom-up, separately for each developer. The columns "Ayan" and "Mirasbek" give the hours of each of us.
 
 The same items are in `B-product-backlog.csv`, ready for import into the YouTrack project RMM (https://ayanshayan.youtrack.cloud/projects/RMM). The requirement identifier is in the summary of each item.
 
 The acceptance criterion of an item is the criterion of its requirement in [A-srs.md](A-srs.md); the scenario of each test is in [J-acceptance-tests.md](J-acceptance-tests.md). "Code" shows what exists on 25 December 2026; no item is done yet, see [K-implementation-status.md](K-implementation-status.md). "Finished in" is the sprint in which the last hours of the item are planned.
 
-| Order | Requirement | Item | Priority | Hours | Mine | Partner | Responsible | Depends on | Code | Finished in sprint |
+| Order | Requirement | Item | Priority | Hours | Ayan | Mirasbek | Responsible | Depends on | Code | Finished in sprint |
 |---|---|---|---|---|---|---|---|---|---|---|
 | PB-01 | NFR-08, NFR-05 | Database schema with constraints, idempotent writes | Must | 1 | 0 | 1 | Mirasbek | none | first version | 1 |
 | PB-02 | FR-01 | Registration | Must | 4 | 2 | 2 | Ayan, Mirasbek | PB-01 | first version | 1 |
@@ -50,4 +50,4 @@ The acceptance criterion of an item is the criterion of its requirement in [A-sr
 
 Items without a sprint are taken in this order if hours remain, or after the course as part of the graduation project. NFR-05 shares item PB-01 with NFR-08. NFR-09 has two items, because pairs are collected in Sprint 1 and the model is trained in Sprint 2.
 
-**Estimates and the first version.** The first version of the code was drafted with Claude (see [I-standards-and-ai-use.md](I-standards-and-ai-use.md)). I did not lower the estimates because of it: the hours now go to reading, correcting and completing this code instead of typing it. The first weekly check will show if they are too high.
+**Estimates and the first version.** The first version of the code was drafted with Claude (see [I-standards-and-ai-use.md](I-standards-and-ai-use.md)). We did not lower the estimates because of it: the hours now go to reading, correcting and completing this code instead of typing it. The first weekly check will show if they are too high.

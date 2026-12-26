@@ -14,7 +14,7 @@ One test per scenario. "Automated" tests run with the commands in `backend/READM
 | FT-06 | FR-04 | Save a complete questionnaire and read it | Same values returned | Automated |
 | FT-07 | FR-04 | Leave out one answer; send cleanliness 6, bedtime 30, an unknown option, an unknown field | 400 that names the field; nothing is saved | Automated |
 | FT-08 | FR-05 | Save preferences with mandatory marks; send minimum 200,000 and maximum 100,000 KZT | Same values returned; 400, old values stay | Automated |
-| FT-09 | FR-06 | 20 students: fitting, other city, budget 1 KZT outside the range, smoker, hidden, blocked, incomplete. Then a candidate's own constraint against me | Exactly the expected names, in both directions | Automated |
+| FT-09 | FR-06 | 20 students: fitting, other city, budget 1 KZT outside the range, smoker, hidden, blocked, incomplete. Then a candidate's own constraint against the searching student | Exactly the expected names, in both directions | Automated |
 | FT-10 | FR-07 | Request with an approved model file and 5 candidates | Method "model", its version, 5 scores from 0 to 1 | Automated |
 | FT-11 | FR-07 | Five kinds of invalid answers | 422 and no score | Automated |
 | FT-12 | FR-08 | Candidates with the same, similar and opposite answers; the same request again | Order: same, similar, opposite; identical second list | Automated |

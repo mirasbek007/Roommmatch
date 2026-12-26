@@ -1,6 +1,6 @@
 # ADR-2. Rank by the model only after it passes an evaluation gate
 
-Status: proposed, for the design review. Author: Ayan Matayev.
+Status: proposed, for the design review. Authors: Ayan Matayev, Mirasbek Idiatulla.
 
 ## Context
 

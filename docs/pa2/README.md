@@ -2,7 +2,7 @@
 
 Earlier documents (Pre-Defense 1, interviews, literature) are in the [diploma project repository](https://github.com/AyanShayan/roommate-matching-app).
 
-Individual submission of Ayan Matayev (SE-2402). RoommateMatch is a graduation project of two students: I build the Mobile App, the design and the usability test and collect the student pairs; Mirasbek Idiatulla (SE-2422) builds the Backend API, the database and the ML Service and submits his own work.
+Team submission of Ayan Matayev (SE-2402) and Mirasbek Idiatulla (SE-2422). Planned responsibilities: Ayan builds the Mobile App and the design, runs the usability test and collects the student pairs; Mirasbek builds the Backend API, the database and the ML Service.
 
 | Component | File |
 |---|---|

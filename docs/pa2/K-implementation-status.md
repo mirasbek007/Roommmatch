@@ -38,7 +38,7 @@ The first two rows, the type check and the bundle also run on every pull request
 ## What remains for the Midterm
 
 1. Run the app on an Android phone. Until now it has run only in a browser.
-2. Each developer reviews the code of his part and can explain it. The first version was drafted with Claude, see `I-standards-and-ai-use.md`.
+2. Both developers review the code of their parts and can explain it. The first version was drafted with Claude, see `I-standards-and-ai-use.md`.
 3. Repeat FT-01, FT-03, FT-06, FT-07 and FT-18 by hand on the phone.
 
 Tasks, hours and responsibilities are in `G-sprint-plan.md`, section "Week 5 in detail".

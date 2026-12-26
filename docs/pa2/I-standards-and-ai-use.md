@@ -28,7 +28,7 @@ Decisions and their rationale are recorded in `E-adr/`. The names of elements co
 
 ## 3. Check of national requirements
 
-Prepared on 25 December 2026 from public sources. I am not a lawyer.
+Prepared on 25 December 2026 from public sources. We are not lawyers.
 
 | Requirement | Source | Effect on the project | Where |
 |---|---|---|---|
@@ -40,7 +40,7 @@ Prepared on 25 December 2026 from public sources. I am not a lawyer.
 
 Laws: https://adilet.zan.kz/rus/docs/Z1300000094 (No. 94-V) and https://adilet.zan.kz/eng/docs/Z2500000230 (No. 230-VIII). Article 21 was read at https://zan.adilet.kz/ru/ob-iskusstvennom-intellekte-17-11-2025-no-230-viii/st-21/.
 
-**Not checked against the law itself:** the rows on Articles 8 and 12 and on the 15 working days come from a commentary, https://metrium.kz/blog/personalnye-dannye-kazakhstan-2026-sait-politika. I must compare them with the text of the law before the discussion with the supervisor.
+**Not checked against the law itself:** the rows on Articles 8 and 12 and on the 15 working days come from a commentary, https://metrium.kz/blog/personalnye-dannye-kazakhstan-2026-sait-politika. We must compare them with the text of the law before the discussion with the supervisor.
 
 **Open question for the supervisor:** does the collection of labeled pairs from 30 students need an approval of the university?
 
@@ -61,8 +61,8 @@ Laws: https://adilet.zan.kz/rus/docs/Z1300000094 (No. 94-V) and https://adilet.z
 
 Affected parts: almost all text and code of Assignment 2 was drafted with the tool. The key prompts are in [prompts/key-prompts.md](prompts/key-prompts.md).
 
-**How it was checked.** The tests were run, and the workflow was completed in a browser. PENDING: which files, estimates and claims I read, checked or changed myself.
+**How it was checked.** The tests were run, and the workflow was completed in a browser. PENDING: which files, estimates and claims each of us read, checked or changed.
 
-**My own input.** The work is based on the Project Sketch, which I wrote with Mirasbek Idiatulla without this tool: the goals, the rough requirements, the main risks, the design of the experiment and the available hours. For PA2 I decided the form of the submission (individual, with the partner's part shown separately), gave the course dates for the plan, and chose the content and number of the slides.
+**Our own input.** The work is based on the Project Sketch, which we wrote without this tool: the goals, the rough requirements, the main risks, the design of the experiment and the available hours. For PA2 Ayan gave the course dates for the plan and chose the content and number of the slides.
 
 **Data.** No real student data were given to the tool. All numbers in `F-proof-of-concept.md` come from running the code in the repository. The students in the demonstration database are invented.
