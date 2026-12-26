@@ -43,7 +43,7 @@ Each of us answers for these parts at the design review and develops them furthe
 | Standards | I, sections 1 and 2 | Ayan for ISO 29148, Mirasbek for ISO 42010 | Requirements; architecture |
 | National requirements, feedback log | I, section 3 | Ayan; Mirasbek for the answer of 26 December | Feedback log (RMM-12) |
 | AI Use Statement, contributions, report | I, section 4, M, report | Both | |
-| Slides at the design review | Slides | Ayan 1 to 3, 7 and 8; Mirasbek 4 to 6 | Same split as above |
+| Slides at the design review | Slides | Ayan 1 to 3 and 7 to 9; Mirasbek 4 to 6 | Same split as above |
 
 ## How the work of Assignment 2 was made
 
@@ -54,6 +54,7 @@ Claude drafted the documents and the code of Assignment 2, see [I-standards-and-
 | Ayan | Published and merged the first draft (PR 24 in the diploma project repository) | 25 December 2026 |
 | Mirasbek | Directed the completion of the assignment with Claude: decided on a team submission and a separate public repository, created this repository, agreed to the proposed hours and the division of the slides | 25 and 26 December 2026 |
 | Mirasbek | Had the first version started in a browser, with the help of Claude, and accepted the result | 26 December 2026 |
+| Mirasbek | Asked for the design of the prototype in the app, and approved the result, which was made with Claude | 26 December 2026 |
 | Mirasbek | Asked the supervisor about the national requirements and reported that she agreed | 26 December 2026 |
 
 From Week 5, commits, reviews and hours in YouTrack show the work of each student.

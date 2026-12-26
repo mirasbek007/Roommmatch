@@ -55,4 +55,4 @@ One test per scenario. "Automated" tests run with the commands in `backend/READM
 | ML-04 | NFR-09 | Pairs with two, one and missing answers | Label 1, label 0, pair left out | Automated |
 | ML-05 | NFR-09 | F1 0.80 against 0.70; 0.73 against 0.70; 99 pairs | Passed; failed; failed | Automated |
 | ML-06 | NFR-09 | Run the gate on at least 100 real pairs | F1 more than 0.05 above both baselines | Planned, Week 8 |
-| XP-01 | NFR-10 | Read every screen with a score | It names the method, says "automatically", promises nothing | Planned; both screens already have the text |
+| XP-01 | NFR-10 | Read every screen with a score | It names the method, says "automatically", promises nothing | Planned; the three screens with a score already have the text |

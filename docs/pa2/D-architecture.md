@@ -63,7 +63,7 @@ The Backend API does not trust the answer of the ML Service: a missing, repeated
 
 ## Names in the diagrams and in the code
 
-Names are identical everywhere. "First version" is the thin version of 25 December 2026, see [K-implementation-status.md](K-implementation-status.md). "Planned" parts do not exist yet and must use these names.
+Names are identical everywhere. "First version" is the thin version of 26 December 2026, see [K-implementation-status.md](K-implementation-status.md). "Planned" parts do not exist yet and must use these names.
 
 | Name | Level | Source code |
 |---|---|---|

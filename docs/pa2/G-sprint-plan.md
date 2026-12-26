@@ -83,7 +83,7 @@ Hours of each item by week, Ayan + Mirasbek:
 
 **Goal.** On an Android phone, a new student registers, answers the questionnaire, sets preferences, sees ranked candidates and compares the answers with one of them. If the ML Service is stopped, the phone shows an error and no score.
 
-**Start.** The first version of 25 December runs these steps in a browser with invented students ([K-implementation-status.md](K-implementation-status.md)).
+**Start.** The first version of 26 December runs these steps in a browser with invented students ([K-implementation-status.md](K-implementation-status.md)).
 
 | Task | Item | Responsible | Hours | Depends on | Accepted when |
 |---|---|---|---|---|---|

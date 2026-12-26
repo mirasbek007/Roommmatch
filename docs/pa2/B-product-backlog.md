@@ -4,7 +4,7 @@ The list is ordered: the top item is done first. The Must items are the MVP. Est
 
 The same items are in `B-product-backlog.csv`, ready for import into the YouTrack project RMM (https://ayanshayan.youtrack.cloud/projects/RMM). The requirement identifier is in the summary of each item.
 
-The acceptance criterion of an item is the criterion of its requirement in [A-srs.md](A-srs.md); the scenario of each test is in [J-acceptance-tests.md](J-acceptance-tests.md). "Code" shows what exists on 25 December 2026; no item is done yet, see [K-implementation-status.md](K-implementation-status.md). "Finished in" is the sprint in which the last hours of the item are planned.
+The acceptance criterion of an item is the criterion of its requirement in [A-srs.md](A-srs.md); the scenario of each test is in [J-acceptance-tests.md](J-acceptance-tests.md). "Code" shows what exists on 26 December 2026; no item is done yet, see [K-implementation-status.md](K-implementation-status.md). "Finished in" is the sprint in which the last hours of the item are planned.
 
 | Order | Requirement | Item | Priority | Hours | Ayan | Mirasbek | Responsible | Depends on | Code | Finished in sprint |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -29,8 +29,8 @@ The acceptance criterion of an item is the criterion of its requirement in [A-sr
 | PB-19 | NFR-04 | Usability | Must | 5 | 5 | 0 | Ayan | PB-04, PB-08, PB-11 | none | 3 |
 | PB-20 | NFR-09 | Train the model and run the evaluation gate | Must | 4 | 0 | 4 | Mirasbek | PB-06 | none | 2 |
 | PB-21 | FR-20 | Profile visibility | Should | 3 | 1 | 2 | Ayan, Mirasbek | PB-09 | none | not planned |
-| PB-22 | FR-10 | Candidate profile page | Should | 4 | 3 | 1 | Ayan, Mirasbek | PB-07, PB-11 | none | not planned |
-| PB-23 | FR-11 | Search filters | Should | 5 | 3 | 2 | Ayan, Mirasbek | PB-11 | none | not planned |
+| PB-22 | FR-10 | Candidate profile page | Should | 4 | 3 | 1 | Ayan, Mirasbek | PB-07, PB-11 | screen only | not planned |
+| PB-23 | FR-11 | Search filters | Should | 5 | 3 | 2 | Ayan, Mirasbek | PB-11 | screen only | not planned |
 | PB-24 | NFR-07 | Compatibility | Should | 4 | 4 | 0 | Ayan | PB-19 | none | not planned |
 | PB-25 | NFR-06 | Maintainability | Should | 4 | 2 | 2 | Ayan, Mirasbek | PB-01 | none | not planned |
 | PB-26 | FR-16 | Student status verification | Could | 6 | 2 | 4 | Ayan, Mirasbek | PB-02 | none | not planned |
